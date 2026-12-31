@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "0.10-beta",
-  "apkUrl": "https://raw.githubusercontent.com/mikelannister82-ui/got-bot-control-releases/main/apk/got-bot-control-v0.10-beta.apk",
-  "sha256": "c72c6cf9e89e7b729fa69c47682927cd8d335fb02439510158506f4f04ffac38",
-  "notes": "Log times now show AM/PM.",
+  "versionCode": 11,
+  "versionName": "0.11-beta",
+  "apkUrl": "https://raw.githubusercontent.com/mikelannister82-ui/got-bot-control-releases/main/apk/got-bot-control-v0.11-beta.apk",
+  "sha256": "a9f2bd0cd344bb2a6e54a1661bfd26939c4383889a53ef1aaeb98543b76f9966",
+  "notes": "Event picker: scroll or search all events.",
   "minVersionCode": 1
 }

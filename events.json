@@ -1,0 +1,999 @@
+{
+  "schema": 1,
+  "updated": "2026-12-30",
+  "game": "Game of Thrones: Conquest",
+  "matchNote": "name is the text saved to ~/event.txt and passed to all.py. all.py uppercases it and looks for it in the OCR text of the Map Finder > Events tab; it matches if the whole name is found, or if every word of 4+ letters is found. So name should be the event name as shown on the Events tab card.",
+  "completeness": "Partial. Only 4 names are confirmed on the real Events tab (Justice of the Seven, Brick Caravans, Scholarly Fragment Caravans, Tournament Grounds). The rest are PvE, rally and caravan event names from official monthly previews (2022-2026), guides and official social posts; whether each shows on the Events tab under exactly this name is unverified. Events from 2017-2021 and any event whose Events-tab label differs from its schedule name are likely missing. Use Custom... for anything not listed.",
+  "events": [
+    {
+      "name": "A Bond Never Forged",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2026/09/01/september-preview-dragonseeds/"
+      ]
+    },
+    {
+      "name": "A Desperate Plan",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2026/01/06/january-preview-honor-of-the-kingsguard-defiance-of-duskendale/"
+      ]
+    },
+    {
+      "name": "A Gruesome Act",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2022/10/31/november-preview-highgarden-harvest-festival-2/",
+        "https://www.gotconquest.com/news/2024/11/01/november-preview-highgarden-harvest-festival-4/",
+        "https://www.gotconquest.com/news/2025/11/04/november-preview-highgarden-harvest-festival-5/",
+        "https://www.gotconquest.com/news/2026/11/03/november-preview-highgarden-harvest-festival-6/"
+      ],
+      "note": "Listed as PvE in Nov 2026 and as PvE Rally in earlier Novembers."
+    },
+    {
+      "name": "A Living Weapon",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2026/07/31/august-preview-history-and-visions-2/"
+      ]
+    },
+    {
+      "name": "The Archery Fields",
+      "aliases": [],
+      "creature": "Elite Knight (Archery)",
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2024/01/30/february-preview-tourney-at-harrenhal-4/",
+        "https://www.gotconquest.com/news/2025/02/03/february-preview-tourney-at-harrenhal-5/",
+        "https://www.gotconquest.com/news/2026/02/03/february-preview-tourney-at-harrenhal-6/"
+      ]
+    },
+    {
+      "name": "Battle for the Living",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve_rally",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2022/05/02/may-preview-march-of-the-dead/"
+      ],
+      "note": "Rally event (PvE Rally)."
+    },
+    {
+      "name": "The Battle of Rook's Rest",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve_rally",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2025/03/05/march-preview-aemond-one-eye/"
+      ],
+      "note": "Rally event (PvE Rally)."
+    },
+    {
+      "name": "Battle of the Trident",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2025/06/03/june-preview-roberts-rebellion/"
+      ]
+    },
+    {
+      "name": "Beasts of the Fourteen Fires",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve_rally",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2024/12/03/december-preview-aegons-conquest-5/",
+        "https://www.gotconquest.com/news/2026/12/02/december-preview-aegons-conquest-7/"
+      ],
+      "note": "Rally event (PvE Rally)."
+    },
+    {
+      "name": "Beg your Leave",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2024/11/01/november-preview-highgarden-harvest-festival-4/",
+        "https://www.gotconquest.com/news/2025/11/04/november-preview-highgarden-harvest-festival-5/"
+      ]
+    },
+    {
+      "name": "The Boar and the Huntress",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2024/06/04/june-preview-dawn-of-fire/"
+      ]
+    },
+    {
+      "name": "Breach at the Wall",
+      "aliases": [],
+      "creature": "Wights, White Walkers",
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2022/05/02/may-preview-march-of-the-dead/",
+        "https://www.gotconquest.com/news/2026/12/02/december-preview-aegons-conquest-7/",
+        "https://www.gotconquest.com/news/2022/06/30/breach-at-the-wall-strategy-guide/"
+      ]
+    },
+    {
+      "name": "Brick Caravans",
+      "aliases": [],
+      "creature": null,
+      "kind": "weekly_caravan",
+      "defaultLevel": "L28-30",
+      "seenOnEventsTab": true,
+      "sources": [
+        "https://www.gotconquest.com/news/2021/01/05/event-overview",
+        "Bot logs /sdcard/Download/farm7j*.log (Events OCR shows 'BRICK CARAVANS')"
+      ]
+    },
+    {
+      "name": "By Blood and By Bond",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2024/04/29/may-preview-house-velaryon/",
+        "https://www.gotconquest.com/news/2025/05/06/may-preview-house-velaryon-2/"
+      ]
+    },
+    {
+      "name": "The Calm Before the Storm",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2026/07/31/august-preview-history-and-visions-2/"
+      ]
+    },
+    {
+      "name": "Children and Giants",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2024/03/04/march-preview-tales-of-the-free-folk/"
+      ]
+    },
+    {
+      "name": "The Clash of Kings",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2024/03/04/march-preview-tales-of-the-free-folk/"
+      ]
+    },
+    {
+      "name": "The Conflagration of the Sept",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve_rally",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2025/08/04/august-preview-margaery-tyrell-golden-rose/"
+      ],
+      "note": "Rally event (PvE Rally)."
+    },
+    {
+      "name": "Council of Usurpers",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve_rally",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2024/06/04/june-preview-dawn-of-fire/"
+      ],
+      "note": "Rally event (PvE Rally)."
+    },
+    {
+      "name": "The Dance of the Dragons",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2026/07/31/august-preview-history-and-visions-2/"
+      ]
+    },
+    {
+      "name": "Dancing With Death",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve_rally",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2022/03/29/april-preview-the-art-of-combat/"
+      ],
+      "note": "Rally event (PvE Rally)."
+    },
+    {
+      "name": "The Defiance of Duskendale",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2026/01/06/january-preview-honor-of-the-kingsguard-defiance-of-duskendale/"
+      ]
+    },
+    {
+      "name": "The Dragon Pit",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2026/07/31/august-preview-history-and-visions-2/"
+      ]
+    },
+    {
+      "name": "Drowned Usurper",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2024/09/03/september-preview-lady-of-the-iron-islands/"
+      ]
+    },
+    {
+      "name": "Duty",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2024/07/02/july-preview-age-of-blood/"
+      ]
+    },
+    {
+      "name": "Ebb and Flow",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve_rally",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2024/04/29/may-preview-house-velaryon/",
+        "https://www.gotconquest.com/news/2025/05/06/may-preview-house-velaryon-2/"
+      ],
+      "note": "Rally event (PvE Rally)."
+    },
+    {
+      "name": "Enter the Lists",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2024/01/30/february-preview-tourney-at-harrenhal-4/",
+        "https://www.gotconquest.com/news/2025/02/03/february-preview-tourney-at-harrenhal-5/",
+        "https://www.gotconquest.com/news/2026/02/03/february-preview-tourney-at-harrenhal-6/"
+      ]
+    },
+    {
+      "name": "Eye for an Eye",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2024/07/02/july-preview-age-of-blood/"
+      ]
+    },
+    {
+      "name": "The Faceless Men",
+      "aliases": [],
+      "creature": "The Faceless Men",
+      "kind": "pve_rally",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2024/01/02/january-preview-the-house-of-black-and-white/"
+      ],
+      "note": "Rally event (PvE Rally)."
+    },
+    {
+      "name": "Field of Fire",
+      "aliases": [],
+      "creature": null,
+      "kind": "seasonal_caravan",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2025/12/02/december-preview-aegons-conquest-6/"
+      ],
+      "note": "Season VII, VIII and IX gear caravans."
+    },
+    {
+      "name": "Fire and Blood",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2024/12/03/december-preview-aegons-conquest-5/",
+        "https://www.gotconquest.com/news/2026/12/02/december-preview-aegons-conquest-7/"
+      ]
+    },
+    {
+      "name": "The Great Hunt",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve_rally",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2022/03/29/april-preview-the-art-of-combat/",
+        "https://www.gotconquest.com/news/2026/12/02/december-preview-aegons-conquest-7/"
+      ],
+      "note": "Rally event: creatures are rallied with alliance members."
+    },
+    {
+      "name": "Grumkins and Snarks",
+      "aliases": [],
+      "creature": "Grumkins and Snarks",
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2024/10/03/october-preview-old-nans-tales-and-7th-anniversary/",
+        "https://www.gotconquest.com/news/2025/10/07/october-preview-8th-anniversary/",
+        "https://www.gotconquest.com/news/2026/10/05/october-preview-9th-anniversary-celebration/"
+      ]
+    },
+    {
+      "name": "Honor Among Wolves",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve_rally",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2024/01/30/february-preview-tourney-at-harrenhal-4/",
+        "https://www.gotconquest.com/news/2025/02/03/february-preview-tourney-at-harrenhal-5/",
+        "https://www.gotconquest.com/news/2026/02/03/february-preview-tourney-at-harrenhal-6/"
+      ],
+      "note": "Rally event (PvE Rally)."
+    },
+    {
+      "name": "The Iron Throne",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2026/07/31/august-preview-history-and-visions-2/"
+      ]
+    },
+    {
+      "name": "Justice of the Seven",
+      "aliases": [],
+      "creature": null,
+      "kind": "event_creature",
+      "defaultLevel": "L20",
+      "seenOnEventsTab": true,
+      "sources": [
+        "Bot logs /sdcard/Download/farm7j*.log (Events OCR shows 'JUSTICE OF THE SEVEN'); ~/event.txt on the tablet"
+      ],
+      "note": "Seen on the Events tab in the bot logs. No public web page found that names it."
+    },
+    {
+      "name": "Justice or Revenge",
+      "aliases": [],
+      "creature": "Greyjoy Captain",
+      "kind": "pve_rally",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2024/09/03/september-preview-lady-of-the-iron-islands/",
+        "https://www.youtube.com/watch?v=tAyuomr6Xqs"
+      ],
+      "note": "Rally event (PvE Rally)."
+    },
+    {
+      "name": "Kin in the North",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2025/01/06/january-preview-house-stark/"
+      ]
+    },
+    {
+      "name": "King of the Isles and Rivers",
+      "aliases": [],
+      "creature": null,
+      "kind": "seasonal_caravan",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2025/12/02/december-preview-aegons-conquest-6/",
+        "https://www.facebook.com/GoTConquest/posts/harrenhal-burnsdefeat-enemy-caravans-in-the-king-of-the-isles-and-rivers-event-t/1296948832471512/"
+      ],
+      "note": "Season IV, V and VI gear caravans."
+    },
+    {
+      "name": "King's Landing",
+      "aliases": [],
+      "creature": null,
+      "kind": "seasonal_caravan",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2025/12/02/december-preview-aegons-conquest-6/",
+        "https://x.com/GOTConquest/status/1996263313219400190"
+      ],
+      "note": "Season I, II and III gear caravans."
+    },
+    {
+      "name": "The Kingmaker's Counsel",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2025/03/05/march-preview-aemond-one-eye/"
+      ]
+    },
+    {
+      "name": "Last Storm",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2024/12/03/december-preview-aegons-conquest-5/",
+        "https://www.gotconquest.com/news/2026/12/02/december-preview-aegons-conquest-7/"
+      ]
+    },
+    {
+      "name": "Laws of Gods and Men",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2025/08/04/august-preview-margaery-tyrell-golden-rose/"
+      ]
+    },
+    {
+      "name": "Liberation of Meereen",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2025/07/02/july-preview-freedom-in-essos-3/",
+        "https://www.gotconquest.com/news/2026/07/02/july-preview-freedom-in-essos-4/"
+      ]
+    },
+    {
+      "name": "The Lion in the Rose Garden",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2025/08/04/august-preview-margaery-tyrell-golden-rose/"
+      ]
+    },
+    {
+      "name": "Long Live the King",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve_rally",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2024/04/02/april-preview-house-baratheon/"
+      ],
+      "note": "Rally event (PvE Rally)."
+    },
+    {
+      "name": "Mad Axe",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2025/10/07/october-preview-8th-anniversary/",
+        "https://www.gotconquest.com/news/2026/10/05/october-preview-9th-anniversary-celebration/"
+      ],
+      "note": "The Oct 2024 preview spells it 'Mad Max'; later previews say 'Mad Axe'."
+    },
+    {
+      "name": "The Mob's Justice",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2024/11/01/november-preview-highgarden-harvest-festival-4/",
+        "https://www.gotconquest.com/news/2025/11/04/november-preview-highgarden-harvest-festival-5/"
+      ],
+      "note": "Listed as PvE in 2024/2025 and as PvE Rally in Nov 2026."
+    },
+    {
+      "name": "One True Weakness",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2025/07/02/july-preview-freedom-in-essos-3/",
+        "https://www.gotconquest.com/news/2026/07/02/july-preview-freedom-in-essos-4/"
+      ]
+    },
+    {
+      "name": "The Painted Table",
+      "aliases": [],
+      "creature": null,
+      "kind": "seasonal_caravan",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2025/12/02/december-preview-aegons-conquest-6/",
+        "https://www.facebook.com/GoTConquest/posts/the-seven-kingdoms-at-wardefeat-enemy-caravans-in-the-painted-table-event-to-ear/1308181048014957/"
+      ],
+      "note": "Season X, XI and XII gear caravans. In Dec 2026 the same name is used for an arc recipe event."
+    },
+    {
+      "name": "Pale Steel Caravans",
+      "aliases": [
+        "Steel Caravans"
+      ],
+      "creature": null,
+      "kind": "weekly_caravan",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2021/01/05/event-overview",
+        "https://www.gotconquest.com/news/2021/01/26/farming-resources/"
+      ],
+      "note": "'Steel Caravans' is only an alias used inside the bot code (all.py MULTI_HIT_EVENTS)."
+    },
+    {
+      "name": "Pruning the Garden",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2026/11/03/november-preview-highgarden-harvest-festival-6/"
+      ]
+    },
+    {
+      "name": "Queen in the North",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2025/01/06/january-preview-house-stark/"
+      ]
+    },
+    {
+      "name": "Quenched Flames",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve_rally",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2026/09/01/september-preview-dragonseeds/"
+      ],
+      "note": "Rally event (PvE Rally)."
+    },
+    {
+      "name": "The Rat Cook",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve_rally",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2024/10/03/october-preview-old-nans-tales-and-7th-anniversary/",
+        "https://www.gotconquest.com/news/2025/10/07/october-preview-8th-anniversary/",
+        "https://www.gotconquest.com/news/2026/10/05/october-preview-9th-anniversary-celebration/"
+      ],
+      "note": "Rally event (PvE Rally)."
+    },
+    {
+      "name": "The Red Sowing",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2026/09/01/september-preview-dragonseeds/"
+      ]
+    },
+    {
+      "name": "Sack of King's Landing",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve_rally",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2025/06/03/june-preview-roberts-rebellion/"
+      ],
+      "note": "Rally event (PvE Rally)."
+    },
+    {
+      "name": "Sam the Slayer II",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2022/05/02/may-preview-march-of-the-dead/"
+      ]
+    },
+    {
+      "name": "Savior of the King",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve_rally",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2026/01/06/january-preview-honor-of-the-kingsguard-defiance-of-duskendale/"
+      ],
+      "note": "Rally event (PvE Rally)."
+    },
+    {
+      "name": "Scholarly Fragment Caravans",
+      "aliases": [],
+      "creature": "Scholarly Fragment Caravan",
+      "kind": "weekly_caravan",
+      "defaultLevel": null,
+      "seenOnEventsTab": true,
+      "sources": [
+        "https://www.gotconquest.com/news/2021/01/05/event-overview",
+        "https://www.gotconquest.com/news/2021/01/26/farming-resources/",
+        "Phone screenshots /sdcard/Download/cal_mf1.png and cal_mf2.png (Events card reads SCHOLARLY FRAGMENT CARAVANS)"
+      ]
+    },
+    {
+      "name": "The Second Prince",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2025/03/05/march-preview-aemond-one-eye/"
+      ]
+    },
+    {
+      "name": "Servants of Light",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2024/04/02/april-preview-house-baratheon/"
+      ]
+    },
+    {
+      "name": "The Siege of Storm's End",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2025/06/03/june-preview-roberts-rebellion/"
+      ]
+    },
+    {
+      "name": "Soldier Pine Caravans",
+      "aliases": [],
+      "creature": null,
+      "kind": "weekly_caravan",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2021/01/05/event-overview",
+        "https://www.gotconquest.com/news/2021/01/26/farming-resources/"
+      ]
+    },
+    {
+      "name": "The Song of Ice and Fire",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2026/07/31/august-preview-history-and-visions-2/"
+      ]
+    },
+    {
+      "name": "Strong Bloodlines",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2024/06/04/june-preview-dawn-of-fire/"
+      ]
+    },
+    {
+      "name": "Three-Eyed Raven: Insight",
+      "aliases": [],
+      "creature": null,
+      "kind": "crafting_pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2026/11/03/november-preview-highgarden-harvest-festival-6/",
+        "https://www.gotconquest.com/news/2026/12/02/december-preview-aegons-conquest-7/"
+      ]
+    },
+    {
+      "name": "Three-Eyed Raven: Insight & Vision",
+      "aliases": [],
+      "creature": null,
+      "kind": "crafting_pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2026/10/05/october-preview-9th-anniversary-celebration/"
+      ]
+    },
+    {
+      "name": "Three-Eyed Raven: Perception & Intuition II",
+      "aliases": [],
+      "creature": null,
+      "kind": "crafting_pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2026/10/05/october-preview-9th-anniversary-celebration/"
+      ]
+    },
+    {
+      "name": "Three-Eyed Raven: Perception & Intuition III",
+      "aliases": [],
+      "creature": null,
+      "kind": "crafting_pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2026/11/03/november-preview-highgarden-harvest-festival-6/"
+      ]
+    },
+    {
+      "name": "Three-Eyed Raven: Perception IV & Three-Eyed Raven: Intuition IV",
+      "aliases": [],
+      "creature": null,
+      "kind": "crafting_pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2026/12/02/december-preview-aegons-conquest-7/"
+      ]
+    },
+    {
+      "name": "To The Last",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2024/04/02/april-preview-house-baratheon/"
+      ]
+    },
+    {
+      "name": "Tournament Grounds",
+      "aliases": [],
+      "creature": "Trial of Seven / Tournament Veterans",
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": true,
+      "sources": [
+        "https://www.gotconquest.com/news/2026/07/02/july-preview-freedom-in-essos-4/",
+        "https://www.gotconquest.com/news/2026/07/31/august-preview-history-and-visions-2/",
+        "https://www.gotconquest.com/news/2026/09/01/september-preview-dragonseeds/",
+        "https://www.gotconquest.com/news/2026/10/05/october-preview-9th-anniversary-celebration/",
+        "https://www.gotconquest.com/news/2026/11/03/november-preview-highgarden-harvest-festival-6/",
+        "https://www.gotconquest.com/news/2026/12/02/december-preview-aegons-conquest-7/",
+        "https://www.gotconquest.com/news/2026/02/24/tournament-grounds-overview/",
+        "https://www.youtube.com/watch?v=Q-mgpwueStA",
+        "Bot logs /sdcard/Download/farm7j*.log (Events OCR shows 'TOURNAMENT GROUNDS')"
+      ]
+    },
+    {
+      "name": "Training Day",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2022/03/29/april-preview-the-art-of-combat/"
+      ]
+    },
+    {
+      "name": "Uprising in Meereen",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve_rally",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2025/07/02/july-preview-freedom-in-essos-3/",
+        "https://www.gotconquest.com/news/2026/07/02/july-preview-freedom-in-essos-4/"
+      ],
+      "note": "Rally event (PvE Rally)."
+    },
+    {
+      "name": "Valar Dohaeris",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2024/01/02/january-preview-the-house-of-black-and-white/"
+      ]
+    },
+    {
+      "name": "Valar Morghulis",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2024/01/02/january-preview-the-house-of-black-and-white/"
+      ]
+    },
+    {
+      "name": "The Velaryon Fleet",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2024/04/29/may-preview-house-velaryon/",
+        "https://www.gotconquest.com/news/2025/05/06/may-preview-house-velaryon-2/"
+      ]
+    },
+    {
+      "name": "Visions of Peace",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve_rally",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2024/07/02/july-preview-age-of-blood/"
+      ],
+      "note": "Rally event (PvE Rally)."
+    },
+    {
+      "name": "Visions of What's to Come",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2026/07/31/august-preview-history-and-visions-2/"
+      ]
+    },
+    {
+      "name": "Weeping Water",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2024/09/03/september-preview-lady-of-the-iron-islands/"
+      ]
+    },
+    {
+      "name": "Where Crows Fly",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve_rally",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2024/03/04/march-preview-tales-of-the-free-folk/"
+      ],
+      "note": "Rally event (PvE Rally)."
+    },
+    {
+      "name": "The White Wolf",
+      "aliases": [],
+      "creature": null,
+      "kind": "pve_rally",
+      "defaultLevel": null,
+      "seenOnEventsTab": false,
+      "sources": [
+        "https://www.gotconquest.com/news/2025/01/06/january-preview-house-stark/"
+      ],
+      "note": "Rally event (PvE Rally)."
+    }
+  ]
+}
