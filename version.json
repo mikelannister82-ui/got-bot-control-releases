@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "0.13-beta",
-  "apkUrl": "https://raw.githubusercontent.com/mikelannister82-ui/got-bot-control-releases/main/apk/got-bot-control-v0.13-beta.apk",
-  "sha256": "b006af97bbed2a35fedd6395caa6416f24073c17f246be129849797e6d9928a0",
-  "notes": "Adds Phone Check for testers: connect to your game phone, capture the key game screens, review the blurred screenshots and send a phone profile.",
+  "versionCode": 14,
+  "versionName": "0.14-beta",
+  "apkUrl": "https://raw.githubusercontent.com/mikelannister82-ui/got-bot-control-releases/main/apk/got-bot-control-v0.14-beta.apk",
+  "sha256": "3748f34b96026b647f9bc8f9920b279efb8dbb2a294aaf39a07332bc831d9235",
+  "notes": "Stop All is now an emergency stop that stops everything, including Bubbles, Train, Farm, Craft and crafting on my computer. Mode buttons are ON/OFF toggles that show their state; opening a screen never starts anything.",
   "minVersionCode": 1
 }
