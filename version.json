@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "0.12-beta",
-  "apkUrl": "https://raw.githubusercontent.com/mikelannister82-ui/got-bot-control-releases/main/apk/got-bot-control-v0.12-beta.apk",
-  "sha256": "d99c838b3a05d5273c38843fdd8b9e1e0bce16dba80040a4d8cec66a3ee8df78",
-  "notes": "Adds Report a problem, with an optional recent log attachment.",
+  "versionCode": 13,
+  "versionName": "0.13-beta",
+  "apkUrl": "https://raw.githubusercontent.com/mikelannister82-ui/got-bot-control-releases/main/apk/got-bot-control-v0.13-beta.apk",
+  "sha256": "b006af97bbed2a35fedd6395caa6416f24073c17f246be129849797e6d9928a0",
+  "notes": "Adds Phone Check for testers: connect to your game phone, capture the key game screens, review the blurred screenshots and send a phone profile.",
   "minVersionCode": 1
 }
